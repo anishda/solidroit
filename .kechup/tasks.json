@@ -1,5 +1,25 @@
 {
-  "next_id": 1,
-  "tasks": {},
+  "next_id": 2,
+  "tasks": {
+    "T1": {
+      "after": [],
+      "block_reason": null,
+      "claimed_at": null,
+      "created_at": "2026-12-13T17:26:01.648870+00:00",
+      "created_by": "claude",
+      "done_at": null,
+      "done_commit": null,
+      "drop_reason": null,
+      "evidence": null,
+      "folder": "tasks/T1-relire-humainement-la-fiche-indu-caf-et-le-courrier-de-conte",
+      "id": "T1",
+      "last_note_at": null,
+      "notes": [],
+      "owner": null,
+      "priority": 1,
+      "state": "todo",
+      "title": "Relire humainement la fiche Indu CAF et le courrier de contestation"
+    }
+  },
   "version": 1
 }

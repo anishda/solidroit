@@ -27,4 +27,16 @@ fiches par situation, sources légales citées, liens officiels, courriers types
 
 ## Work (kechup — do not edit)
 
+Doing:
+- (none)
+
+Blocked:
+- (none)
+
+Todo:
+- T1: Relire humainement la fiche Indu CAF et le courrier de contestation
+
+Done (last 5):
+- (none)
+
 <!-- kechup:end -->
