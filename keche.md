@@ -31,7 +31,7 @@ Doing:
 - (none)
 
 Blocked:
-- (none)
+- T5: Configurer les secrets de déploiement et vérifier l'accès SFTP de My Webapp (waits for T4)
 
 Todo:
 - T1: Relire humainement la fiche Indu CAF et le courrier de contestation
