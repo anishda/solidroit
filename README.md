@@ -11,6 +11,7 @@ npm run check:links  # vérifie les URLs (réseau requis)
 
 - Contenu : `src/content/fiches`, `src/content/courriers` (schéma : `src/content.config.ts`).
 - Contribuer : voir `CONTRIBUTING.md`.
+- Tâches et notes projet : `keche.md`, suivi par [kechup](https://github.com/erogol/kechup) (consignes agents dans `AGENTS.md`).
 - État actuel : 3 fiches pilotes et 2 modèles, tous en `brouillon` (aucune relecture humaine).
 
 ## Licences
