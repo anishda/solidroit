@@ -37,6 +37,7 @@ Todo:
 - T1: Relire humainement la fiche Indu CAF et le courrier de contestation
 - T2: Relire humainement la fiche Versement CPAM manquant
 - T3: Relire humainement la fiche Arrêt de travail refusé et le courrier IJ
+- T4: Choisir le nom de domaine et fixer SITE_URL
 
 Done (last 5):
 - (none)

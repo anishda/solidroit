@@ -1,5 +1,5 @@
 {
-  "next_id": 4,
+  "next_id": 5,
   "tasks": {
     "T1": {
       "after": [],
@@ -57,6 +57,25 @@
       "priority": 1,
       "state": "todo",
       "title": "Relire humainement la fiche Arr\u00eat de travail refus\u00e9 et le courrier IJ"
+    },
+    "T4": {
+      "after": [],
+      "block_reason": null,
+      "claimed_at": null,
+      "created_at": "2026-12-13T17:26:02.448301+00:00",
+      "created_by": "claude",
+      "done_at": null,
+      "done_commit": null,
+      "drop_reason": null,
+      "evidence": null,
+      "folder": "tasks/T4-choisir-le-nom-de-domaine-et-fixer-site-url",
+      "id": "T4",
+      "last_note_at": null,
+      "notes": [],
+      "owner": null,
+      "priority": 2,
+      "state": "todo",
+      "title": "Choisir le nom de domaine et fixer SITE_URL"
     }
   },
   "version": 1
