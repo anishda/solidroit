@@ -35,6 +35,7 @@ Blocked:
 
 Todo:
 - T1: Relire humainement la fiche Indu CAF et le courrier de contestation
+- T2: Relire humainement la fiche Versement CPAM manquant
 
 Done (last 5):
 - (none)
