@@ -1,5 +1,5 @@
 {
-  "next_id": 3,
+  "next_id": 4,
   "tasks": {
     "T1": {
       "after": [],
@@ -38,6 +38,25 @@
       "priority": 1,
       "state": "todo",
       "title": "Relire humainement la fiche Versement CPAM manquant"
+    },
+    "T3": {
+      "after": [],
+      "block_reason": null,
+      "claimed_at": null,
+      "created_at": "2026-12-13T17:26:02.167692+00:00",
+      "created_by": "claude",
+      "done_at": null,
+      "done_commit": null,
+      "drop_reason": null,
+      "evidence": null,
+      "folder": "tasks/T3-relire-humainement-la-fiche-arr-t-de-travail-refus-et-le-cou",
+      "id": "T3",
+      "last_note_at": null,
+      "notes": [],
+      "owner": null,
+      "priority": 1,
+      "state": "todo",
+      "title": "Relire humainement la fiche Arr\u00eat de travail refus\u00e9 et le courrier IJ"
     }
   },
   "version": 1

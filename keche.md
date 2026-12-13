@@ -36,6 +36,7 @@ Blocked:
 Todo:
 - T1: Relire humainement la fiche Indu CAF et le courrier de contestation
 - T2: Relire humainement la fiche Versement CPAM manquant
+- T3: Relire humainement la fiche Arrêt de travail refusé et le courrier IJ
 
 Done (last 5):
 - (none)
