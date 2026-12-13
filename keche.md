@@ -32,6 +32,7 @@ Doing:
 
 Blocked:
 - T5: Configurer les secrets de déploiement et vérifier l'accès SFTP de My Webapp (waits for T4)
+- T6: Premier déploiement public du site (waits for T1; waits for T2; waits for T3; waits for T5)
 
 Todo:
 - T1: Relire humainement la fiche Indu CAF et le courrier de contestation
