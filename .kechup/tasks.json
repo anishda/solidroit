@@ -87,7 +87,7 @@
       "created_by": "claude",
       "done_at": null,
       "done_commit": null,
-      "drop_reason": null,
+      "drop_reason": "Remplac\u00e9 par T7 : plus de secrets GitHub ni d'envoi SFTP vers My Webapp",
       "evidence": null,
       "folder": "tasks/T5-configurer-les-secrets-de-d-ploiement-et-v-rifier-l-acc-s-sf",
       "id": "T5",
@@ -95,7 +95,7 @@
       "notes": [],
       "owner": null,
       "priority": 2,
-      "state": "todo",
+      "state": "dropped",
       "title": "Configurer les secrets de d\u00e9ploiement et v\u00e9rifier l'acc\u00e8s SFTP de My Webapp"
     },
     "T6": {

@@ -31,7 +31,6 @@ Doing:
 - T7: Mettre le site en prod sur le VPS avec pi-deploy, accès par Tailscale [claude]
 
 Blocked:
-- T5: Configurer les secrets de déploiement et vérifier l'accès SFTP de My Webapp (waits for T4)
 - T6: Premier déploiement public du site (waits for T1; waits for T2; waits for T3; waits for T7)
 
 Todo:
