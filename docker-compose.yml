@@ -5,8 +5,9 @@ services:
     container_name: solidroit
     restart: unless-stopped
     # Joignable par Tailscale seulement. TAILSCALE_IP est dans le .env, à côté de ce fichier.
+    # Port éloigné de la plage que YunoHost attribue à ses applications (8095 et suivants).
     ports:
-      - "${TAILSCALE_IP:?}:8096:8080"
+      - "${TAILSCALE_IP:?}:18096:8080"
     read_only: true
     tmpfs: [/tmp]
     cap_drop: [ALL]
