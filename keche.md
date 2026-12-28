@@ -13,7 +13,8 @@ fiches par situation, sources légales citées, liens officiels, courriers types
 ## Décisions
 
 - Stack : Astro (site statique), schéma de front-matter validé au build (`src/content.config.ts`).
-- Hébergement : YunoHost, app My Webapp, déploiement manuel par rsync/SSH (`.github/workflows/deploy.yml`).
+- Hébergement : VPS YunoHost, image Docker construite par GitHub à chaque fusion et installée par `pi-deploy` (voir `README.md`). Remplace l'envoi manuel par rsync vers My Webapp.
+- Accès limité à Tailscale tant que le site n'est pas ouvert au public.
 - Licences : code AGPL-3.0, contenu CC BY-SA 4.0.
 - Relecture en trois étapes : `brouillon` → `verifie_ia` → `valide_humain`. L'IA aide à vérifier, elle ne valide jamais.
 - Règles de contenu : voir `CONTRIBUTING.md` (article précis cité, Légifrance, liens officiels uniquement, aucune donnée personnelle).
@@ -22,7 +23,6 @@ fiches par situation, sources légales citées, liens officiels, courriers types
 ## Questions ouvertes
 
 - Nom de domaine définitif et `SITE_URL`.
-- L'accès SFTP/rsync de My Webapp fonctionne-t-il comme prévu ?
 - Publier les fiches encore en `brouillon`, ou attendre la validation humaine ?
 
 ## Work (kechup — do not edit)
