@@ -1,0 +1,9 @@
+.git
+.github
+.kechup
+.astro
+.env
+.env.*
+node_modules
+dist
+tasks

@@ -1,0 +1,13 @@
+# Utilisé sur le VPS, où pi-deploy installe l'image construite par GitHub.
+services:
+  solidroit:
+    image: solidroit:current
+    container_name: solidroit
+    restart: unless-stopped
+    # Joignable par Tailscale seulement. TAILSCALE_IP est dans le .env, à côté de ce fichier.
+    ports:
+      - "${TAILSCALE_IP:?}:8096:8080"
+    read_only: true
+    tmpfs: [/tmp]
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
