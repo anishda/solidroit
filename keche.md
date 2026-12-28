@@ -31,7 +31,7 @@ Doing:
 - T7: Mettre le site en prod sur le VPS avec pi-deploy, accès par Tailscale [claude]
 
 Blocked:
-- T6: Premier déploiement public du site (waits for T1; waits for T2; waits for T3; waits for T7)
+- T6: Premier déploiement public du site (waits for T1; waits for T2; waits for T3; waits for T7; waits for T4)
 
 Todo:
 - T1: Relire humainement la fiche Indu CAF et le courrier de contestation
