@@ -28,7 +28,7 @@ fiches par situation, sources légales citées, liens officiels, courriers types
 ## Work (kechup — do not edit)
 
 Doing:
-- (none)
+- T7: Mettre le site en prod sur le VPS avec pi-deploy, accès par Tailscale [claude]
 
 Blocked:
 - T5: Configurer les secrets de déploiement et vérifier l'accès SFTP de My Webapp (waits for T4)
@@ -39,7 +39,6 @@ Todo:
 - T2: Relire humainement la fiche Versement CPAM manquant
 - T3: Relire humainement la fiche Arrêt de travail refusé et le courrier IJ
 - T4: Choisir le nom de domaine et fixer SITE_URL
-- T7: Mettre le site en prod sur le VPS avec pi-deploy, accès par Tailscale
 
 Done (last 5):
 - (none)

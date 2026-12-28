@@ -125,7 +125,7 @@
     "T7": {
       "after": [],
       "block_reason": null,
-      "claimed_at": null,
+      "claimed_at": "2026-12-28T18:34:58.130015+00:00",
       "created_at": "2026-12-28T18:34:55.308715+00:00",
       "created_by": "claude",
       "done_at": null,
@@ -136,9 +136,9 @@
       "id": "T7",
       "last_note_at": null,
       "notes": [],
-      "owner": null,
+      "owner": "claude",
       "priority": 2,
-      "state": "todo",
+      "state": "doing",
       "title": "Mettre le site en prod sur le VPS avec pi-deploy, acc\u00e8s par Tailscale"
     }
   },
