@@ -23,11 +23,11 @@ Chaque fusion dans `main` se met en ligne seule sur le VPS :
 1. `deploy.yml` construit l'image du site (`Dockerfile`) et la publie sur `ghcr.io/anishda/solidroit:deploy`. Si la construction échoue, rien n'est publié.
 2. Sur le VPS, `pi-deploy` cherche une nouvelle image toutes les 5 minutes, l'installe et contrôle que le site répond. Sinon, il remet la version d'avant.
 
-GitHub n'a ni secret ni accès au VPS. Le site n'est joignable que par Tailscale (`TAILSCALE_IP` dans le `.env` du VPS, port 8096), le temps de relire les fiches et de choisir un domaine.
+GitHub n'a ni secret ni accès au VPS. Le site n'est joignable que par Tailscale (`TAILSCALE_IP` dans le `.env` du VPS, port 18096), le temps de relire les fiches et de choisir un domaine.
 
 ```sh
 docker build -t solidroit:current .   # essayer l'image en local
-TAILSCALE_IP=127.0.0.1 docker compose up      # http://localhost:8096
+TAILSCALE_IP=127.0.0.1 docker compose up      # http://localhost:18096
 ```
 
 Nom du site : variable `PUBLIC_SITE_NAME` à la construction (« Solidroit » par défaut).
